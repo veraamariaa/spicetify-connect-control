@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Connect Control",
+    "description": "Adds an on/off slider next to the \"Connect to a device\" button so you can turn it off without hiding it.",
+    "main": "connectControl.js",
+    "preview": "preview.png",
+    "readme": "README.md",
+    "authors": [
+      {
+        "name": "veraamariaa",
+        "url": "https://github.com/veraamariaa"
+      }
+    ],
+    "tags": ["connect", "device", "toggle", "playbar"]
+  }
+]
